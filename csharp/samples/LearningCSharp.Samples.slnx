@@ -1,0 +1,21 @@
+<Solution>
+  <Project Path="ch02-hello/ch02-hello.csproj" />
+  <Project Path="ch03-types/ch03-types.csproj" />
+  <Project Path="ch04-control-flow/ch04-control-flow.csproj" />
+  <Project Path="ch05-methods/ch05-methods.csproj" />
+  <Project Path="ch06-classes/ch06-classes.csproj" />
+  <Project Path="ch07-inheritance/ch07-inheritance.csproj" />
+  <Project Path="ch08-interfaces/ch08-interfaces.csproj" />
+  <Project Path="ch09-encapsulation/ch09-encapsulation.csproj" />
+  <Project Path="ch10-collections/ch10-collections.csproj" />
+  <Project Path="ch11-generics/ch11-generics.csproj" />
+  <Project Path="ch12-linq/ch12-linq.csproj" />
+  <Project Path="ch13-exceptions/ch13-exceptions.csproj" />
+  <Project Path="ch14-delegates/ch14-delegates.csproj" />
+  <Project Path="ch15-async/ch15-async.csproj" />
+  <Project Path="ch16-records/ch16-records.csproj" />
+  <Project Path="ch17-nullable/ch17-nullable.csproj" />
+  <Project Path="ch18-file-io/ch18-file-io.csproj" />
+  <Project Path="ch19-dependency-injection/ch19-dependency-injection.csproj" />
+  <Project Path="ch20-web-api/ch20-web-api.csproj" />
+</Solution>
